@@ -1,0 +1,17 @@
+# EmotionEye OS dependencies (Python 3.12 compatible)
+
+numpy>=1.24.0
+opencv-python>=4.8.0.76
+mediapipe>=0.10.10
+pyautogui>=0.9.53
+pyaudio>=0.2.13
+SpeechRecognition>=3.10.0
+pyttsx3>=2.90
+customtkinter>=5.2.0
+pillow>=10.0.0
+psutil>=5.9.5
+pynput>=1.7.6
+requests>=2.31.0
+pygame>=2.2.0
+
+
